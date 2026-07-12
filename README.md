@@ -4,7 +4,7 @@ Secure RAG Auditor is an AI-powered security log analysis platform built with Fa
 
 It demonstrates how to build a security-sensitive RAG system with authentication, RBAC, prompt injection defense, clearance-aware retrieval, threat intelligence enrichment, incident workflow orchestration, audit logging, CI validation, and containerized deployment.
 
-![CI](https://github.com/suryaprakash737/Secure_Rag_Auditor/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/krishking02/Secure_Rag_Auditor/actions/workflows/ci.yml/badge.svg)
 
 ## Project Overview
 
